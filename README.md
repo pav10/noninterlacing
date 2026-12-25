@@ -7,6 +7,9 @@ exactly, finds and certifies non-interlacing polynomials, works with
 codifferents of arbitrary totally real orders, and re-runs every computational
 claim of the draft ([`results/paper_verification.md`](results/paper_verification.md)).
 
+The [Salem proof record](docs/salem-proof-record/README.md) collects the later
+proofs, counterexamples, and open steps from the Salem number investigations.
+
 ## Definitions
 
 Let `f ∈ Z[x]` be monic, squarefree, of degree `d`, with real roots
